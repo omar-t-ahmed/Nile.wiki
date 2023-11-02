@@ -1,6 +1,6 @@
 Welcome to the Nile Wiki!
 
-# Nile Proposal
+# Nile Design Documents
 
 * [MVP List](MVP-List)
 * [Database Schema](Database-Schema)
