@@ -1,6 +1,6 @@
 #  Feature List
 
-Bluebird, a Twitter clone, is a e-commerce website that allows users to list and purchase items and have them shipped straight to their home. 
+Nile, an Amazon clone, is a e-commerce website that allows users to list and purchase items and have them shipped straight to their home. 
 
 ### 1. Hosting (Date: 11/10/2023)
 * Set up the hosting environment for Nile, ensuring it's accessible to users.
