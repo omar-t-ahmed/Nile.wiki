@@ -27,12 +27,12 @@
     },
     cart_items: {
       1: {
-        itemId: 1
-        userId: 2
+        item_id: 1
+        user_id: 2
       }, 
       2: {
-        itemId: 2
-        userId: 2
+        item_id: 2
+        user_id: 2
       }
     },
     reviews: {
@@ -40,15 +40,15 @@
         id: 1,
         body: "This is a great product!",
         rating: 5,
-        userId: 1,
-        itemId: 1
+        user_id: 1,
+        item_id: 1
       },
       2: {
         id: 1,
         body: "Cheap material",
         rating: 2,
-        userId: 1,
-        itemId: 2
+        user_id: 1,
+        item_id: 2
       }
     },
   },
