@@ -25,13 +25,13 @@
         category: "Clothing"
       }
     },
-    carts: {
+    cart_items: {
       1: {
-        id: 1,
-        userId: 1
+        itemId: 1
+        userId: 2
       }, 
       2: {
-        id: 2,
+        itemId: 2
         userId: 2
       }
     },
