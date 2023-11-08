@@ -18,7 +18,7 @@ updated_at | datetime | not null
 * index on email, unique: true
 * index on session_token, unique: true
 * has_many :reviews
-* has_one :cart
+* has_many :cart_items
 
 ## Items
 
@@ -34,7 +34,7 @@ updated_at | datetime | not null
 * has_many :reviews
 * has_many :carts
 
-## Carts
+## CartItems
 
 column name | data type | details
 -- | -- | --
