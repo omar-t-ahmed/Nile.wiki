@@ -2,9 +2,9 @@
 * `/` - Home Page
   * `Items`
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 * `/signup`
-  * `SessionForm`
+  * `LoginForm`
 * `/items/:itemId`
   * `ItemShow`
 * `/items/:itemId/reviews`
