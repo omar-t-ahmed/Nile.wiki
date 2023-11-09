@@ -39,8 +39,8 @@ updated_at | datetime | not null
 column name | data type | details
 -- | -- | --
 id | bigint | not null, primary key
-user_id | bigint | not null, indexed
-item_id | bigint | not null, indexed
+user_id | bigint | not null, indexed, foreign key
+item_id | bigint | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -54,8 +54,8 @@ column name | data type | details
 id | bigint | not null, primary key
 body | text | not null
 rating | int | not null
-user_id | bigint | not null, indexed
-item_id | bigint | not null, indexed
+user_id | bigint | not null, indexed, foreign key
+item_id | bigint | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
