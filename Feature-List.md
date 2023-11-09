@@ -29,7 +29,7 @@ Nile, an Amazon clone, is a e-commerce website that allows users to list and pur
 ### 6. Search (Date: 11/22/2023)
 * Implement a search functionality that allows users to search for products based on keywords, categories, or other relevant criteria.
 
-### 7. Production README (Date: 11/22)
+### 7. Production README (Date: 11/22/2023)
 
 
 ## Bonus Features:
