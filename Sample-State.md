@@ -27,11 +27,11 @@
     },
     cart_items: {
       1: {
-        itemId: 1
+        itemId: 1,
         userId: 2
       }, 
       2: {
-        itemId: 2
+        itemId: 2,
         userId: 2
       }
     },
@@ -53,12 +53,12 @@
     },
   },
   ui: {
-    loading: true/false
+    loading: true/false,
     modal: true/false
   },
   errors: {
-    login: ['invalid username or password']
-    registration: ['password must be at least 8 characters']
+    login: ['invalid username or password'],
+    registration: ['password must be at least 8 characters'],
     cart: ['exceeded item limit']
   },
   session: {
