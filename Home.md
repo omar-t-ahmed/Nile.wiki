@@ -2,7 +2,7 @@ Welcome to the Nile Wiki!
 
 # Nile Design Documents
 
-![Nile](#)
+[Nile Live](https://www.google.com)
 
 + [Feature List](Feature-List)
 + [Database Schema](Database-Schema)
