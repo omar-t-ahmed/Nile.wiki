@@ -2,6 +2,8 @@ Welcome to the Nile Wiki!
 
 # Nile Design Documents
 
+![Nile](#)
+
 + [Feature List](Feature-List)
 + [Database Schema](Database-Schema)
 + [Sample State](Sample-State)
