@@ -42,4 +42,3 @@ Nile, an Amazon clone, is a e-commerce website that allows users to list and pur
 * Allow users to create and manage lists of products, such as wishlists or shopping lists.
 * Users can add and remove products from their lists.
 * Users can view and edit their lists.
-* Remember to define specific dates and timeframes for each feature's development, assign responsibilities, and provide additional details and requirements as necessary.
